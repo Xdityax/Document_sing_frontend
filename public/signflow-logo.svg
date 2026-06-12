@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="72" viewBox="0 0 232 72" fill="none">
+  <defs>
+    <linearGradient id="shield" x1="18" y1="8" x2="58" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48D5FF"/>
+      <stop offset="0.45" stop-color="#126FFF"/>
+      <stop offset="1" stop-color="#0749C8"/>
+    </linearGradient>
+    <linearGradient id="shieldEdge" x1="43" y1="7" x2="60" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7BE6FF"/>
+      <stop offset="1" stop-color="#00A9FF"/>
+    </linearGradient>
+    <linearGradient id="word" x1="82" y1="17" x2="214" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B48B8"/>
+      <stop offset="1" stop-color="#17B8FF"/>
+    </linearGradient>
+    <filter id="softShadow" x="7" y="4" width="66" height="66" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#0756D9" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <path d="M40 7.5L66 16.2V33.2C66 49.1 55.7 61.7 40 67C24.3 61.7 14 49.1 14 33.2V16.2L40 7.5Z" fill="url(#shield)"/>
+    <path d="M40 7.5L66 16.2V33.2C66 49.1 55.7 61.7 40 67V7.5Z" fill="url(#shieldEdge)" opacity="0.72"/>
+    <path d="M40 7.5L66 16.2V33.2C66 49.1 55.7 61.7 40 67C24.3 61.7 14 49.1 14 33.2V16.2L40 7.5Z" stroke="#0B43B9" stroke-width="1.4"/>
+    <path d="M24 28.8C29.7 17.6 50.5 13.8 56.1 21.4C61.8 29.1 38.7 32.8 33.6 40.6C30.1 46 39.4 44.4 44.9 40.4" stroke="white" stroke-width="6" stroke-linecap="round"/>
+    <path d="M27.8 48.7L35.2 57.2L59.5 31.4" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25.4 18.8L29.1 20.5L30.8 24.2L32.4 20.5L36.2 18.8L32.4 17.2L30.8 13.4L29.1 17.2L25.4 18.8Z" fill="white" opacity="0.95"/>
+  </g>
+
+  <text x="82" y="48" fill="url(#word)" font-family="Manrope, Segoe UI, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-1.4">SignFlow</text>
+</svg>
