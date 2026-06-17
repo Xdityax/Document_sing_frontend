@@ -55,7 +55,7 @@ function Register() {
       return;
     }
 
-    setNotice("Account created. Check your email to verify the account, then sign in.");
+    setNotice("Account created. go to the sign-in page to log in.");
   };
 
   return (
